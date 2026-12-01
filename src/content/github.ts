@@ -48,6 +48,7 @@ export interface GitHubActivityData {
   publicRepos: number;
   originalRepos: number;
   totalStars: number;
+  dpiStars?: number;
   weeks: ContributionDay[][];
   last30Days?: ContributionDay[];
   stackDistribution?: LanguageShare[];
@@ -75,7 +76,8 @@ export const GITHUB_ACTIVITY: GitHubActivityData = {
   },
   "publicRepos": 32,
   "originalRepos": 23,
-  "totalStars": 30,
+  "totalStars": 35,
+  "dpiStars": 31,
   "stackDistribution": GITHUB_STACK_BASELINE,
   "weeks": [
     [

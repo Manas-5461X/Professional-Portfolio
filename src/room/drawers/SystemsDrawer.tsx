@@ -13,7 +13,7 @@ export function SystemsDrawer({ isOpen, onClose }: SystemsDrawerProps) {
       onClose={onClose}
       category="Systems & Security"
       title="DPI Engine & Network Security"
-      badge="26★ GitHub Stars"
+      badge="31★ GitHub Stars"
       actionText="Open DPI Case Study"
       actionHref="/projects/dpi-engine"
     >
@@ -26,7 +26,7 @@ export function SystemsDrawer({ isOpen, onClose }: SystemsDrawerProps) {
             </h3>
           </div>
           <span className="font-mono text-xs text-[var(--signal)] font-semibold">
-            ★ 26 Stars
+            ★ 31 Stars
           </span>
         </div>
 

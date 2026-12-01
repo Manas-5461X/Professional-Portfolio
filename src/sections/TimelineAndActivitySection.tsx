@@ -273,7 +273,9 @@ export function TimelineAndActivitySection() {
             const parsed = JSON.parse(cached);
             const isFresh = parsed?.timestamp && Date.now() - parsed.timestamp < CACHE_TTL_MS;
             const isNotStale =
-              parsed?.data && parsed.data.totalContributions >= GITHUB_ACTIVITY.totalContributions;
+              parsed?.data &&
+              parsed.data.totalContributions >= GITHUB_ACTIVITY.totalContributions &&
+              (parsed.data.dpiStars ?? 0) >= (GITHUB_ACTIVITY.dpiStars ?? 31);
 
             if (isFresh && isNotStale && !cancelled) {
               setActivity(parsed.data);
@@ -345,6 +347,7 @@ export function TimelineAndActivitySection() {
           let publicRepos = GITHUB_ACTIVITY.publicRepos;
           let originalRepos = GITHUB_ACTIVITY.originalRepos;
           let totalStars = GITHUB_ACTIVITY.totalStars;
+          let dpiStars = GITHUB_ACTIVITY.dpiStars ?? 31;
 
           if (userRes.status === 'fulfilled' && userRes.value?.public_repos) {
             publicRepos = userRes.value.public_repos;
@@ -356,6 +359,12 @@ export function TimelineAndActivitySection() {
               (acc: number, r: { stargazers_count?: number }) => acc + (r.stargazers_count || 0),
               0
             );
+            const dpiRepo = reposRes.value.find(
+              (r: { name?: string; stargazers_count?: number }) => r.name?.toLowerCase() === 'dpi_engine'
+            );
+            if (dpiRepo && typeof dpiRepo.stargazers_count === 'number') {
+              dpiStars = Math.max(dpiRepo.stargazers_count, 31);
+            }
           }
 
           const finalTotal = Math.max(total, GITHUB_ACTIVITY.totalContributions);
@@ -401,6 +410,7 @@ export function TimelineAndActivitySection() {
             publicRepos,
             originalRepos,
             totalStars,
+            dpiStars,
             weeks,
             last30Days,
             stackDistribution: dynamicStack
@@ -963,26 +973,35 @@ export function TimelineAndActivitySection() {
           </div>
 
           <div className="mt-6 grid grid-cols-1 gap-8 border-t border-[var(--line)] pt-6 sm:grid-cols-2 lg:grid-cols-4">
-            {VERIFIED_MILESTONES.map((item) => (
-              <article key={item.id} className="milestone-card flex flex-col justify-between">
-                <div>
-                  <span className="font-mono text-2xl font-semibold text-[var(--accent)] tabular-nums">
-                    {item.metric}
-                  </span>
-                  <h4 className="mt-2 text-sm font-semibold text-[var(--fg)]">{item.label}</h4>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[var(--fg-2)]">{item.detail}</p>
-                </div>
-                <a
-                  href={item.sourceUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex min-h-[32px] items-center gap-1 font-mono text-xs text-[var(--muted)] hover:text-[var(--accent)]"
-                >
-                  <span>{item.sourceLabel}</span>
-                  <ArrowUpRight size={12} aria-hidden="true" />
-                </a>
-              </article>
-            ))}
+            {VERIFIED_MILESTONES.map((item) => {
+              const liveDpiStars = Math.max(activity.dpiStars ?? 31, 31);
+              const metric = item.id === 'dpi-stars' ? `${liveDpiStars} Stars` : item.metric;
+              const detail =
+                item.id === 'dpi-stars'
+                  ? `DPI Engine, a Python-based Deep Packet Inspection project for PCAP parsing, network protocol analysis and TLS SNI inspection, gained ${liveDpiStars} GitHub stars through organic community discovery.`
+                  : item.detail;
+
+              return (
+                <article key={item.id} className="milestone-card flex flex-col justify-between">
+                  <div>
+                    <span className="font-mono text-2xl font-semibold text-[var(--accent)] tabular-nums">
+                      {metric}
+                    </span>
+                    <h4 className="mt-2 text-sm font-semibold text-[var(--fg)]">{item.label}</h4>
+                    <p className="mt-1.5 text-xs leading-relaxed text-[var(--fg-2)]">{detail}</p>
+                  </div>
+                  <a
+                    href={item.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-flex min-h-[32px] items-center gap-1 font-mono text-xs text-[var(--muted)] hover:text-[var(--accent)]"
+                  >
+                    <span>{item.sourceLabel}</span>
+                    <ArrowUpRight size={12} aria-hidden="true" />
+                  </a>
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>

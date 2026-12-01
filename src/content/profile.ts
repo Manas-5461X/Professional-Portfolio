@@ -256,10 +256,10 @@ export const TIMELINE: TimelineEntry[] = [
 export const VERIFIED_MILESTONES: VerifiedMilestone[] = [
   {
     id: 'dpi-stars',
-    metric: '26 Stars',
+    metric: '31 Stars',
     label: 'Open-source Community Recognition',
     detail:
-      'DPI Engine, a Python-based Deep Packet Inspection project for PCAP parsing, network protocol analysis and TLS SNI inspection, gained 26 GitHub stars through organic community discovery.',
+      'DPI Engine, a Python-based Deep Packet Inspection project for PCAP parsing, network protocol analysis and TLS SNI inspection, gained 31 GitHub stars through organic community discovery.',
     sourceLabel: 'DPI Engine Repository',
     sourceUrl: 'https://github.com/Manas-5461X/DPI_Engine'
   },

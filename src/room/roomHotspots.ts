@@ -64,7 +64,7 @@ export const ROOM_HOTSPOTS: Record<HotspotId, HotspotMeta> = {
     shortLabel: 'Server Rack',
     category: 'Systems & DPI',
     description: '19” rack with blinking packet inspection switch & DPI Engine terminal.',
-    badge: '26★ DPI Engine',
+    badge: '31★ DPI Engine',
     iconName: 'HardDrives',
     worldPosition: [3.8, 2.2, 1.3],
     camera: {
@@ -105,8 +105,8 @@ export const ROOM_HOTSPOTS: Record<HotspotId, HotspotMeta> = {
     label: 'Milestone Pedestal',
     shortLabel: 'Milestones',
     category: 'Milestones',
-    description: '157 LeetCode problems solved, 1,000+ GitHub contributions & 26 DPI Stars.',
-    badge: '157 LeetCode & 1k+ Git',
+    description: '175 LeetCode problems solved, 1,000+ GitHub contributions & 31 DPI Stars.',
+    badge: '175 LeetCode & 1k+ Git',
     iconName: 'Trophy',
     worldPosition: [1.6, 1.3, 2.4],
     camera: {

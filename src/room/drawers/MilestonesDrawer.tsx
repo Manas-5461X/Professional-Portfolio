@@ -100,12 +100,12 @@ export function MilestonesDrawer({ isOpen, onClose }: MilestonesDrawerProps) {
             </h3>
           </div>
           <span className="font-mono text-xs text-[#FBBF24] font-bold">
-            26 Stars
+            31 Stars
           </span>
         </div>
 
         <p className="text-xs text-[var(--muted)] leading-relaxed">
-          Gained 26 GitHub stars through organic community discovery by network engineers and systems developers.
+          Gained 31 GitHub stars through organic community discovery by network engineers and systems developers.
         </p>
 
         <a

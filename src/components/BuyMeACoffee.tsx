@@ -66,13 +66,13 @@ export function BuyMeACoffee({ variant }: BuyMeACoffeeProps) {
       data-cursor="Coffee"
       aria-label="Buy Manas a coffee on BuyMeACoffee"
     >
-      <div className="flex items-center justify-between gap-3">
-        <span className="mono muted flex items-center gap-2">
-          <span className="inline-block h-1.5 w-1.5 rounded-full bg-[var(--signal)] shadow-[0_0_8px_var(--signal)]" />
-          0xCAFEBABE // Fuel the builds
+      <div className="flex items-center justify-between gap-2">
+        <span className="mono muted flex items-center gap-2 min-w-0">
+          <span className="inline-block h-1.5 w-1.5 rounded-full bg-[var(--signal)] shadow-[0_0_8px_var(--signal)] shrink-0" />
+          <span className="truncate">0xCAFEBABE // Fuel the builds</span>
         </span>
-        <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[var(--signal)] transition-all duration-300 group-hover:scale-110 group-hover:border-[var(--signal)]/50 group-hover:bg-[var(--signal)]/15">
-          <EspressoCupIcon className="w-[18px] h-[18px]" />
+        <span className="inline-flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[var(--signal)] transition-all duration-300 group-hover:scale-110 group-hover:border-[var(--signal)]/50 group-hover:bg-[var(--signal)]/15 shrink-0">
+          <EspressoCupIcon className="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" />
         </span>
       </div>
 
@@ -81,7 +81,7 @@ export function BuyMeACoffee({ variant }: BuyMeACoffeeProps) {
         <span className="italic text-[var(--signal)]">caffeinated.</span>
       </span>
 
-      <span className="mono flex items-center justify-between gap-2 text-xs text-[var(--paper)] opacity-85">
+      <span className="mono flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--paper)] opacity-85">
         <span className="truncate">buymeacoffee.com/manas5461x</span>
         <span className="inline-flex items-center gap-1 font-medium text-[var(--signal)] shrink-0">
           <span>Pour a cup</span>

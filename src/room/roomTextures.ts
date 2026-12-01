@@ -152,7 +152,7 @@ export function createTerminalScreenTexture(isDark: boolean): CanvasTexture {
     { text: 'STATISTICS:', col: '#38BDF8' },
     { text: '  • Total Packets: 77 | Forwarded: 76 | Dropped: 1', col: '#EEEAE2' },
     { text: '  • Worker 0: 38 pkts | Worker 1: 39 pkts', col: '#EEEAE2' },
-    { text: '  • Community: 26 GitHub Stars (Organic)', col: '#FBBF24' },
+    { text: '  • Community: 31 GitHub Stars (Organic)', col: '#FBBF24' },
     { text: ' ', col: '#000' },
     { text: '$ dpi-engine --listen eth0 --filter tls.sni', col: '#10B981' },
     { text: '● Sniffing packets live on interface eth0...', col: '#10B981' }
@@ -205,7 +205,7 @@ export function createWhiteboardTexture(isDark: boolean): CanvasTexture {
   // Diagram 1: DPI Packet Parsing Flow
   ctx.font = 'bold 15px "Geist Mono", monospace';
   ctx.fillStyle = isDark ? '#38BDF8' : '#0284C7';
-  ctx.fillText('01. PACKET FILTERING & TLS SNI (DPI Engine v2.0 — 26★)', 40, 95);
+  ctx.fillText('01. PACKET FILTERING & TLS SNI (DPI Engine v2.0 — 31★)', 40, 95);
 
   const drawBox = (x: number, y: number, w: number, h: number, text: string, strokeCol: string, bgCol: string) => {
     ctx.fillStyle = bgCol;
@@ -290,7 +290,7 @@ export function createWhiteboardTexture(isDark: boolean): CanvasTexture {
   ctx.fillText('• 1,000+ Contributions / 12 mo', 755, 285);
   ctx.fillText('• 143 Active Days', 755, 305);
   ctx.fillText('• BITS Pilani (2025–2029)', 755, 325);
-  ctx.fillText('• DPI Engine: 26 GitHub Stars', 755, 345);
+  ctx.fillText('• DPI Engine: 31 GitHub Stars', 755, 345);
 
   // Bottom quote
   ctx.font = 'italic 16px "Instrument Serif", Georgia, serif';

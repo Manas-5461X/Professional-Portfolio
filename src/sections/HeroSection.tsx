@@ -38,7 +38,7 @@ export function HeroSection() {
           {PROFILE.heroPositioning} {PROFILE.heroSubheadline}
         </p>
 
-        <div data-hero-fade className="hero-actions flex flex-wrap items-center gap-2.5">
+        <div data-hero-fade className="hero-actions">
           <button
             type="button"
             onClick={() => scrollToElement('#projects')}
