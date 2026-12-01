@@ -4,6 +4,7 @@ import { ArrowUpRight } from '@phosphor-icons/react';
 import { useGSAP } from '@gsap/react';
 import { PROFILE } from '../content/profile';
 import { gsap, ScrollTrigger, isReducedMotion } from '../lib/smooth';
+import { BuyMeACoffee } from './BuyMeACoffee';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -384,6 +385,8 @@ export function Footer() {
           >
             {PROFILE.email}
           </a>
+
+          <BuyMeACoffee variant="footer" />
         </div>
       </div>
 
@@ -393,7 +396,7 @@ export function Footer() {
           &copy; 2026 {PROFILE.name}. Built in {PROFILE.location}.
         </span>
 
-        <nav aria-label="Social navigation" className="flex items-center gap-6">
+        <nav aria-label="Social navigation" className="flex flex-wrap items-center gap-6">
           <a
             className="ulink text-[var(--paper)] opacity-80 hover:opacity-100"
             href={PROFILE.linkedin}
@@ -409,6 +412,14 @@ export function Footer() {
             rel="noopener noreferrer"
           >
             GitHub
+          </a>
+          <a
+            className="ulink text-[var(--paper)] opacity-80 hover:opacity-100"
+            href={PROFILE.buyMeACoffee}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy Me a Coffee
           </a>
         </nav>
       </div>

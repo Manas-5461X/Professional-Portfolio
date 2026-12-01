@@ -37,6 +37,7 @@ export const PROFILE = {
   mailto: 'mailto:manas.devx@gmail.com',
   github: 'https://github.com/Manas-5461X',
   linkedin: 'https://www.linkedin.com/in/manas-gandhi-09a341375/',
+  buyMeACoffee: 'https://buymeacoffee.com/manas5461x',
   heroHeadline: 'Manas Gandhi',
   heroPositioning:
     'Software developer exploring the intersection of AI-ML, Backend development and cybersecurity.',

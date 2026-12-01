@@ -3,6 +3,7 @@ import { PROFILE } from '../content/profile';
 import { PROJECTS } from '../content/projects';
 import { scrollToElement } from '../lib/smooth';
 import { FieldBackground } from '../components/FieldBackground';
+import { BuyMeACoffee } from '../components/BuyMeACoffee';
 
 export function HeroSection() {
   return (
@@ -77,6 +78,8 @@ export function HeroSection() {
           >
             GitHub <span className="arrow">&#8599;</span>
           </a>
+
+          <BuyMeACoffee variant="hero" />
         </div>
       </div>
 
