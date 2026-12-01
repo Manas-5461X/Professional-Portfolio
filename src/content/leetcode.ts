@@ -11,10 +11,10 @@ export interface LeetCodeData {
 
 export const LEETCODE_BASELINE: LeetCodeData = {
   username: 'Manas-5461X',
-  totalSolved: 175,
-  easySolved: 108,
-  mediumSolved: 61,
+  totalSolved: 186,
+  easySolved: 110,
+  mediumSolved: 70,
   hardSolved: 6,
-  ranking: '#1,088,892',
+  ranking: '#962,697',
   profileUrl: 'https://leetcode.com/u/Manas-5461X/'
 };

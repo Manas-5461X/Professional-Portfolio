@@ -274,10 +274,10 @@ export const VERIFIED_MILESTONES: VerifiedMilestone[] = [
   },
   {
     id: 'contributions',
-    metric: '1,000+',
+    metric: '1,165+',
     label: 'GitHub Contributions in 12 Months',
     detail:
-      'Recorded 1,000+ GitHub contributions (1,047 verified) across 143 active days between November 2025 and November 2026, reflecting a combination of software development, repository activity and coding practice.',
+      'Recorded 1,165 GitHub contributions across 158 active days in the past 12 months, reflecting consistent software development, repository activity and coding practice.',
     sourceLabel: 'GitHub Profile',
     sourceUrl: 'https://github.com/Manas-5461X'
   },

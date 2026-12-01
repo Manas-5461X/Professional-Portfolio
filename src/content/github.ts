@@ -25,14 +25,54 @@ export const LANGUAGE_COLORS: Record<string, string> = {
 };
 
 export const GITHUB_STACK_BASELINE: LanguageShare[] = [
-  { name: 'Python', count: 8, percent: 31, color: '#38bdf8' },
-  { name: 'JavaScript', count: 5, percent: 19, color: '#facc15' },
-  { name: 'TypeScript', count: 4, percent: 15, color: '#3b82f6' },
-  { name: 'HTML', count: 3, percent: 12, color: '#f97316' },
-  { name: 'CSS', count: 3, percent: 12, color: '#a855f7' },
-  { name: 'Java', count: 1, percent: 4, color: '#d97706' },
-  { name: 'Dart', count: 1, percent: 4, color: '#06b6d4' },
-  { name: 'C', count: 1, percent: 4, color: '#10b981' }
+  {
+    "name": "Python",
+    "count": 8,
+    "percent": 29,
+    "color": "#38bdf8"
+  },
+  {
+    "name": "JavaScript",
+    "count": 5,
+    "percent": 18,
+    "color": "#facc15"
+  },
+  {
+    "name": "TypeScript",
+    "count": 4,
+    "percent": 14,
+    "color": "#3b82f6"
+  },
+  {
+    "name": "HTML",
+    "count": 3,
+    "percent": 11,
+    "color": "#f97316"
+  },
+  {
+    "name": "Java",
+    "count": 3,
+    "percent": 11,
+    "color": "#d97706"
+  },
+  {
+    "name": "CSS",
+    "count": 3,
+    "percent": 11,
+    "color": "#a855f7"
+  },
+  {
+    "name": "Dart",
+    "count": 1,
+    "percent": 4,
+    "color": "#06b6d4"
+  },
+  {
+    "name": "C",
+    "count": 1,
+    "percent": 4,
+    "color": "#10b981"
+  }
 ];
 
 export interface GitHubActivityData {
@@ -56,16 +96,16 @@ export interface GitHubActivityData {
 
 export const GITHUB_ACTIVITY: GitHubActivityData = {
   "username": "Manas-5461X",
-  "generatedAt": "2026-11-13T18:44:30.979Z",
+  "generatedAt": "2026-12-01T12:58:59.037Z",
   "range": {
-    "start": "2025-11-09",
-    "end": "2026-11-13"
+    "start": "2025-11-30",
+    "end": "2026-12-01"
   },
-  "totalContributions": 1047,
-  "activeDays": 143,
-  "avgPerActiveDay": 7.3,
+  "totalContributions": 1165,
+  "activeDays": 158,
+  "avgPerActiveDay": 7.4,
   "currentStreak": {
-    "length": 8
+    "length": 2
   },
   "longestStreak": {
     "length": 12
@@ -74,102 +114,61 @@ export const GITHUB_ACTIVITY: GitHubActivityData = {
     "date": "2026-04-19",
     "count": 48
   },
-  "publicRepos": 32,
-  "originalRepos": 23,
-  "totalStars": 35,
+  "publicRepos": 35,
+  "originalRepos": 25,
+  "totalStars": 36,
   "dpiStars": 31,
-  "stackDistribution": GITHUB_STACK_BASELINE,
+  "stackDistribution": [
+    {
+      "name": "Python",
+      "count": 8,
+      "percent": 29,
+      "color": "#38bdf8"
+    },
+    {
+      "name": "JavaScript",
+      "count": 5,
+      "percent": 18,
+      "color": "#facc15"
+    },
+    {
+      "name": "TypeScript",
+      "count": 4,
+      "percent": 14,
+      "color": "#3b82f6"
+    },
+    {
+      "name": "HTML",
+      "count": 3,
+      "percent": 11,
+      "color": "#f97316"
+    },
+    {
+      "name": "Java",
+      "count": 3,
+      "percent": 11,
+      "color": "#d97706"
+    },
+    {
+      "name": "CSS",
+      "count": 3,
+      "percent": 11,
+      "color": "#a855f7"
+    },
+    {
+      "name": "Dart",
+      "count": 1,
+      "percent": 4,
+      "color": "#06b6d4"
+    },
+    {
+      "name": "C",
+      "count": 1,
+      "percent": 4,
+      "color": "#10b981"
+    }
+  ],
   "weeks": [
-    [
-      {
-        "date": "2025-11-09",
-        "count": 0
-      },
-      {
-        "date": "2025-11-10",
-        "count": 0
-      },
-      {
-        "date": "2025-11-11",
-        "count": 0
-      },
-      {
-        "date": "2025-11-12",
-        "count": 0
-      },
-      {
-        "date": "2025-11-13",
-        "count": 0
-      },
-      {
-        "date": "2025-11-14",
-        "count": 0
-      },
-      {
-        "date": "2025-11-15",
-        "count": 0
-      }
-    ],
-    [
-      {
-        "date": "2025-11-16",
-        "count": 0
-      },
-      {
-        "date": "2025-11-17",
-        "count": 0
-      },
-      {
-        "date": "2025-11-18",
-        "count": 0
-      },
-      {
-        "date": "2025-11-19",
-        "count": 0
-      },
-      {
-        "date": "2025-11-20",
-        "count": 0
-      },
-      {
-        "date": "2025-11-21",
-        "count": 0
-      },
-      {
-        "date": "2025-11-22",
-        "count": 0
-      }
-    ],
-    [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -1664,6 +1663,84 @@ export const GITHUB_ACTIVITY: GitHubActivityData = {
       {
         "date": "2026-11-13",
         "count": 30
+      },
+      {
+        "date": "2026-11-14",
+        "count": 36
+      }
+    ],
+    [
+      {
+        "date": "2026-11-15",
+        "count": 4
+      },
+      {
+        "date": "2026-11-16",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 0
+      },
+      {
+        "date": "2026-11-19",
+        "count": 11
+      },
+      {
+        "date": "2026-11-20",
+        "count": 13
+      },
+      {
+        "date": "2026-11-21",
+        "count": 8
+      }
+    ],
+    [
+      {
+        "date": "2026-11-22",
+        "count": 8
+      },
+      {
+        "date": "2026-11-23",
+        "count": 4
+      },
+      {
+        "date": "2026-11-24",
+        "count": 23
+      },
+      {
+        "date": "2026-11-25",
+        "count": 14
+      },
+      {
+        "date": "2026-11-26",
+        "count": 24
+      },
+      {
+        "date": "2026-11-27",
+        "count": 4
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 9
+      },
+      {
+        "date": "2026-12-01",
+        "count": 5
       }
     ]
   ]

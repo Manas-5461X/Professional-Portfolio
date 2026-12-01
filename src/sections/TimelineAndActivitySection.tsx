@@ -975,11 +975,15 @@ export function TimelineAndActivitySection() {
           <div className="mt-6 grid grid-cols-1 gap-8 border-t border-[var(--line)] pt-6 sm:grid-cols-2 lg:grid-cols-4">
             {VERIFIED_MILESTONES.map((item) => {
               const liveDpiStars = Math.max(activity.dpiStars ?? 31, 31);
-              const metric = item.id === 'dpi-stars' ? `${liveDpiStars} Stars` : item.metric;
-              const detail =
-                item.id === 'dpi-stars'
-                  ? `DPI Engine, a Python-based Deep Packet Inspection project for PCAP parsing, network protocol analysis and TLS SNI inspection, gained ${liveDpiStars} GitHub stars through organic community discovery.`
-                  : item.detail;
+              let metric = item.metric;
+              let detail = item.detail;
+              if (item.id === 'dpi-stars') {
+                metric = `${liveDpiStars} Stars`;
+                detail = `DPI Engine, a Python-based Deep Packet Inspection project for PCAP parsing, network protocol analysis and TLS SNI inspection, gained ${liveDpiStars} GitHub stars through organic community discovery.`;
+              } else if (item.id === 'contributions') {
+                metric = `${activity.totalContributions.toLocaleString()}+`;
+                detail = `Recorded ${activity.totalContributions.toLocaleString()} GitHub contributions across ${activity.activeDays} active days in the past 12 months, reflecting consistent software development, repository activity and coding practice.`;
+              }
 
               return (
                 <article key={item.id} className="milestone-card flex flex-col justify-between">
